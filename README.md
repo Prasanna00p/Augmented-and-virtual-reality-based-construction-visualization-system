@@ -1,58 +1,114 @@
-## Title of the Project
-Small description about the project like one below
-The integration of a chatbot within a hostel booking system, aimed at streamlining the reservation process for students and improving the overall user experience.
+## Augmented & Virtual Reality Based Construction System
+
+An intelligent construction visualization system that uses Augmented Reality (AR) and Virtual Reality (VR) to provide immersive, interactive visualization of building designs before actual construction. The system enhances planning accuracy, improves communication among stakeholders, and reduces design errors and rework.
 
 ## About
-<!--Detailed Description about the project-->
-Tailored Chatbot for Hostel Booking System is a project designed to integrate a chatbot that leverages advanced natural language processing techniques to understand and respond to user queries to the hostel booking system. Traditional hostel booking processes are often time-consuming and involve manual searches and extensive communication with hostel staff. This project seeks to overcome these challenges by creating an easy-to-use chatbot interface that assists students in addressing inquiries.
+
+In the construction and architectural industry, project planning and design visualization are traditionally carried out using 2D drawings, blueprints, and static 3D models. While these methods provide technical accuracy, they often fail to convey a realistic sense of scale, depth, and spatial relationships—especially for non-technical stakeholders such as clients. This limitation leads to misunderstandings, late-stage design changes, increased costs, and project delays.
+
+This project proposes an Augmented and Virtual Reality Based Construction System that transforms traditional visualization into an immersive experience. The system allows users to upload 3D architectural models and visualize them using VR headsets for full immersion or AR-enabled mobile devices for real-world overlay visualization. Users can perform virtual walkthroughs, interact with structural elements, and measure dimensions in real time.
+
+The system is developed using the Unity game engine with C# programming, integrating AR and VR SDKs to ensure smooth rendering and interaction. By enabling early-stage design validation and interactive exploration, the system improves decision-making, enhances collaboration, and minimizes construction risks. This platform can be extended in the future to support BIM integration, real-time collaboration, and AI-based design analysis. involve manual searches and extensive communication with hostel staff. This project seeks to overcome these challenges by creating an easy-to-use chatbot interface that assists students in addressing inquiries.
 
 ## Features
-<!--List the features of the project as shown below-->
-- Implements advance neural network method.
-- A framework based application for deployment purpose.
-- High scalability.
-- Less time complexity.
-- A specific scope of Chatbot response model, using json data format.
+
+Immersive construction visualization using AR and VR
+
+Virtual walkthrough of building interiors and exteriors
+
+Real-time object interaction (move, rotate, scale)
+
+Accurate spatial measurement and dimension analysis
+
+Improved communication between architects, engineers, and clients
+
+User-friendly and interactive visualization interface
+
+Modular architecture for future scalability
 
 ## Requirements
-<!--List the requirements of the project as shown below-->
-* Operating System: Requires a 64-bit OS (Windows 10 or Ubuntu) for compatibility with deep learning frameworks.
-* Development Environment: Python 3.6 or later is necessary for coding the sign language detection system.
-* Deep Learning Frameworks: TensorFlow for model training, MediaPipe for hand gesture recognition.
-* Image Processing Libraries: OpenCV is essential for efficient image processing and real-time hand gesture recognition.
-* Version Control: Implementation of Git for collaborative development and effective code management.
-* IDE: Use of VSCode as the Integrated Development Environment for coding, debugging, and version control integration.
-* Additional Dependencies: Includes scikit-learn, TensorFlow (versions 2.4.1), TensorFlow GPU, OpenCV, and Mediapipe for deep learning tasks.
-
+Operating System:
+Windows 10 / Windows 11 (64-bit).
+Development Environment:
+Unity 3D Game Engine,
+C# Programming Language.
+AR & VR Technologies:
+ARCore (Android) / ARKit (iOS) for Augmented Reality,
+OpenXR / Oculus SDK for Virtual Reality.
+3D Modeling Tools:
+Blender,
+SketchUp.
+Hardware:
+Standard PC/Laptop with minimum 4 GB RAM,
+Dedicated GPU (recommended),
+AR-enabled smartphone,
+VR headset (optional).
 ## System Architecture
 <!--Embed the system architecture diagram as shown below-->
 
-![Screenshot 2023-11-25 133637](https://github.com/<<yourusername>>/Hand-Gesture-Recognition-System/assets/75235455/a60c11f3-0a11-47fb-ac89-755d5f45c995)
+<img width="914" height="479" alt="image" src="https://github.com/user-attachments/assets/619648e8-4155-446d-b01a-df7370b9f1dd" />
 
 
 ## Output
 
 <!--Embed the Output picture at respective places as shown below as shown below-->
-#### Output1 - Name of the output
+#### Output1 
 
-![Screenshot 2023-11-25 134037](https://github.com/<<yourusername>>/Hand-Gesture-Recognition-System/assets/75235455/8c2b6b5c-5ed2-4ec4-b18e-5b6625402c16)
+<img width="1386" height="620" alt="image" src="https://github.com/user-attachments/assets/c8d6b668-fa43-4528-9760-836760c94ddf" />
 
-#### Output2 - Name of the output
-![Screenshot 2023-11-25 134253](https://github.com/<<yourusername>>/Hand-Gesture-Recognition-System/assets/75235455/5e05c981-05ca-4aaa-aea2-d918dcf25cb7)
+#### Output2
+<img width="449" height="810" alt="image" src="https://github.com/user-attachments/assets/ca8405bf-6afa-4eb6-8785-2a95e9bd35c0" />
 
-Detection Accuracy: 96.7%
-Note: These metrics can be customized based on your actual performance evaluations.
+#### Output3
+<img width="460" height="785" alt="image" src="https://github.com/user-attachments/assets/e9e70a09-e2c3-43cc-b500-74b34b6a2912" />
+
+#### Output4
+<img width="446" height="792" alt="image" src="https://github.com/user-attachments/assets/154c4817-e724-4fbb-8b01-490989956d73" />
 
 
 ## Results and Impact
-<!--Give the results and impact as shown below-->
-The Sign Language Detection System enhances accessibility for individuals with hearing and speech impairments, providing a valuable tool for inclusive communication. The project's integration of computer vision and deep learning showcases its potential for intuitive and interactive human-computer interaction.
+The Augmented & Virtual Reality Based Construction System successfully demonstrates the practical application of immersive technologies in construction planning and design validation.
 
-This project serves as a foundation for future developments in assistive technologies and contributes to creating a more inclusive and accessible digital environment.
+Visualization Accuracy:
+The system provides a realistic perception of space, scale, and structure, significantly reducing design misinterpretation.
 
+User Experience:
+Immersive walkthroughs and interactive features improve understanding for both technical and non-technical users.
+
+Cost & Time Efficiency:
+Early detection of design flaws reduces rework, saving construction time and cost.
+
+Technical Performance:
+The Unity-based architecture ensures smooth real-time rendering and interaction on standard hardware.
+
+Core Achievement:
+The project proves that AR and VR are powerful tools for transforming traditional construction visualization into an interactive, intelligent planning system.
+
+This project lays a strong foundation for future smart construction solutions and contributes to the advancement of digital transformation in the construction and architectural domain.
 ## Articles published / References
-1. N. S. Gupta, S. K. Rout, S. Barik, R. R. Kalangi, and B. Swampa, “Enhancing Heart Disease Prediction Accuracy Through Hybrid Machine Learning Methods ”, EAI Endorsed Trans IoT, vol. 10, Mar. 2024.
-2. A. A. BIN ZAINUDDIN, “Enhancing IoT Security: A Synergy of Machine Learning, Artificial Intelligence, and Blockchain”, Data Science Insights, vol. 2, no. 1, Feb. 2024.
+Azuma, R. T., “A Survey of Augmented Reality,”
+IEEE Computer Graphics and Applications, Vol. 21, No. 6, 2020.
+
+Sampaio, A. Z., “Virtual Reality Technology Applied in Civil Engineering,”
+Journal of Civil Engineering and Architecture, 2022.
+
+IEEE Xplore, “Immersive Virtual Reality for Construction Visualization,”
+IEEE Conference Publications, 2023.
+
+ResearchGate, “Applications of Augmented and Virtual Reality in Building Design,”
+2021.
+
+Unity Technologies, “Unity Manual – AR and VR Development,”
+Unity Documentation.
+
+Google Developers, “ARCore Developer Guide,”
+Augmented Reality Development Documentation.
+
+Oculus Developers, “Oculus SDK and OpenXR Documentation,”
+Meta Reality Labs.
+
+Blender Foundation, “Blender 3D Modeling Tool Documentation,”
+Official Blender Documentation.
 
 
 
